@@ -1,0 +1,21 @@
+/**
+ * @name Ayu Dark
+ * @author mirage
+ * @version 0.1.0
+ * @description Ayu Dark theme for Discord
+ * @website https://github.com/lrxyab/ayu-dark-discord
+ **/
+
+@use "sass:math";
+@use "ayu/palette" as *;
+@use "ayu/hljs" as code;
+
+.visual-refresh.theme-dark,
+.visual-refresh .theme-dark {
+  $brand: $accent;
+
+  @import "components/tweaks/dark";
+  @import "theme";
+
+  @include code.theme;
+}

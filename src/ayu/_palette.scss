@@ -1,0 +1,62 @@
+// Ayu Dark palette — taken from shatur/neovim-ayu (lua/ayu/colors.lua, mirage = false).
+// Exposed under the upstream theme's variable names so its Discord components work unchanged.
+// Values marked "derived" are interpolated between real Ayu tokens because the upstream
+// palette has a few more steps in its gray ramp than Ayu does.
+
+// Backgrounds ---------------------------------------------------------------
+$base: #0b0e14; // nvim bg
+$mantle: #0b0e14; // flattened: every main surface uses the base background
+$crust: #05070a; // nvim panel_shadow (text on accent, deep frame)
+$surface0: #11151c; // nvim line
+$surface1: #1e222a; // nvim guide_normal
+$surface2: #2c3340; // derived (between guide_normal and guide_active)
+$overlay0: #3c414a; // nvim guide_active
+$overlay1: #454b55; // nvim gutter_normal
+$overlay2: #626975; // nvim gutter_active
+
+// Foregrounds --------------------------------------------------------------
+$text: #bfbdb6; // nvim fg
+$subtext1: #a6a49d; // derived (~85% fg)
+$subtext0: #7d838d; // derived (muted text / channel names)
+
+// Accents ------------------------------------------------------------------
+$accent: #e6b450; // nvim accent (gold)
+$rosewater: #e6b673; // nvim special
+$flamingo: #f07178; // nvim markup
+$pink: #f07178; // nvim markup
+$red: #f07178; // nvim markup
+$maroon: #d95757; // nvim error
+$peach: #ff8f40; // nvim keyword
+$yellow: #e6b450; // nvim accent
+$green: #aad94c; // nvim string
+$teal: #95e6cb; // nvim regexp
+$sky: #39bae6; // nvim tag
+$sapphire: #59c2ff; // nvim entity
+$blue: #59c2ff; // nvim entity
+$lavender: #d2a6ff; // nvim constant
+$mauve: #cb9ff8; // nvim lsp_parameter
+
+// Extra semantic tokens (used by the highlight.js theme) --------------------
+$ayu-comment: #636a72; // nvim comment
+$ayu-keyword: #ff8f40; // nvim keyword
+$ayu-func: #ffb454; // nvim func
+$ayu-entity: #59c2ff; // nvim entity
+$ayu-string: #aad94c; // nvim string
+$ayu-regexp: #95e6cb; // nvim regexp
+$ayu-tag: #39bae6; // nvim tag
+$ayu-special: #e6b673; // nvim special
+$ayu-constant: #d2a6ff; // nvim constant
+$ayu-operator: #f29668; // nvim operator
+$ayu-error: #d95757; // nvim error
+
+// Diffs / VCS --------------------------------------------------------------
+$ayu-added: #7fd962; // nvim vcs_added
+$ayu-removed: #f26d78; // nvim vcs_removed
+$ayu-added-bg: #1d2214; // nvim vcs_added_bg
+$ayu-removed-bg: #2d2220; // nvim vcs_removed_bg
+$ayu-selection: #1b3a5b; // nvim selection_bg
+
+// Elevated surfaces --------------------------------------------------------
+// One step up from the flat background: message composer, text inputs and the
+// scrollbar thumb (light on dark).
+$elevated: #141821; // nvim panel_bg, lifted to the OpenCode panel shade

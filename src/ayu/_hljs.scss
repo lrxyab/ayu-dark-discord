@@ -1,0 +1,153 @@
+// highlight.js theme for Ayu Dark, mirroring the token set of the upstream
+// theme's highlight.js integration.
+
+@use "palette" as *;
+
+@mixin theme {
+  // Root of a code block. Discord puts the .hljs class on the same element
+  // as the theme class, hence the compound selector.
+  &.hljs {
+    color: $text;
+    background: $base;
+  }
+
+  .hljs-keyword {
+    color: $ayu-keyword;
+  }
+  .hljs-built_in {
+    color: $ayu-entity;
+  }
+  .hljs-type {
+    color: $ayu-entity;
+  }
+  .hljs-literal {
+    color: $ayu-constant;
+  }
+  .hljs-number {
+    color: $ayu-constant;
+  }
+  .hljs-operator {
+    color: $ayu-operator;
+  }
+  .hljs-punctuation {
+    color: $text;
+  }
+  .hljs-property {
+    color: $ayu-tag;
+  }
+  .hljs-regexp {
+    color: $ayu-regexp;
+  }
+  .hljs-string {
+    color: $ayu-string;
+  }
+  .hljs-char.escape_ {
+    color: $ayu-regexp;
+  }
+  .hljs-subst {
+    color: $text;
+  }
+  .hljs-symbol {
+    color: $ayu-special;
+  }
+  .hljs-variable {
+    color: $text;
+  }
+  .hljs-variable.language_ {
+    color: $ayu-keyword;
+  }
+  .hljs-variable.constant_ {
+    color: $ayu-constant;
+  }
+  .hljs-title {
+    color: $ayu-func;
+  }
+  .hljs-title.class_ {
+    color: $ayu-entity;
+  }
+  .hljs-title.function_ {
+    color: $ayu-func;
+  }
+  .hljs-params {
+    color: $text;
+  }
+  .hljs-comment {
+    color: $ayu-comment;
+    font-style: italic;
+  }
+  .hljs-doctag {
+    color: $ayu-tag;
+  }
+  .hljs-meta {
+    color: $ayu-special;
+  }
+  .hljs-section {
+    color: $ayu-func;
+  }
+  .hljs-tag {
+    color: $ayu-tag;
+  }
+  .hljs-name {
+    color: $ayu-keyword;
+  }
+  .hljs-attr {
+    color: $ayu-entity;
+  }
+  .hljs-attribute {
+    color: $ayu-string;
+  }
+  .hljs-bullet {
+    color: $ayu-tag;
+  }
+  .hljs-code {
+    color: $ayu-string;
+  }
+  .hljs-emphasis {
+    color: $ayu-special;
+    font-style: italic;
+  }
+  .hljs-strong {
+    color: $ayu-func;
+    font-weight: bold;
+  }
+  .hljs-formula {
+    color: $ayu-regexp;
+  }
+  .hljs-link {
+    color: $ayu-entity;
+    font-style: italic;
+  }
+  .hljs-quote {
+    color: $ayu-comment;
+    font-style: italic;
+  }
+  .hljs-selector-tag {
+    color: $ayu-keyword;
+  }
+  .hljs-selector-id {
+    color: $ayu-func;
+  }
+  .hljs-selector-class {
+    color: $ayu-string;
+  }
+  .hljs-selector-attr {
+    color: $ayu-constant;
+  }
+  .hljs-selector-pseudo {
+    color: $ayu-tag;
+  }
+  .hljs-template-tag {
+    color: $ayu-keyword;
+  }
+  .hljs-template-variable {
+    color: $ayu-constant;
+  }
+  .hljs-addition {
+    color: $ayu-added;
+    background: rgba($ayu-added, 0.15);
+  }
+  .hljs-deletion {
+    color: $ayu-removed;
+    background: rgba($ayu-removed, 0.15);
+  }
+}
